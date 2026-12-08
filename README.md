@@ -92,6 +92,14 @@ Through this project, I gained practical experience with:
 - Bash scripting and automation
 - Git and GitHub version control
 
+## Project Execution Screenshots
+
+### Python Script Execution
+![Python Execution](screenshots/python-execution.png)
+
+### Bash Automation Execution
+![Bash Automation](screenshots/bash-automation.png)
+
 ## 👨‍💻 Author
 
 **Owais Maqbool**
